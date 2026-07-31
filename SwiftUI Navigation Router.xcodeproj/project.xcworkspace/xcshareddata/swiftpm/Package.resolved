@@ -1,0 +1,15 @@
+{
+  "originHash" : "430ac1f9e1b1085665d9546e3fdb021c866f852a7690e6b9f38e935ec9f08440",
+  "pins" : [
+    {
+      "identity" : "router",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/vishwasshukla0507/Router",
+      "state" : {
+        "revision" : "2973fdd8b9e8f431765e24c80a6363a2a66ed733",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
