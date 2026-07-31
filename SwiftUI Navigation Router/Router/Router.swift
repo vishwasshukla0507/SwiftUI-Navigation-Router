@@ -31,11 +31,13 @@ final class Router: ObservableObject {
     }
     
     func navigateBack() {
+        guard navPath.count > 0 else { return }
         navPath.removeLast()
         navigationStack.removeLast()
     }
     
     func navigateToRoot() {
+        guard navPath.count > 0 else { return }
         navPath.removeLast(navPath.count)
         navigationStack.removeAll()
     }

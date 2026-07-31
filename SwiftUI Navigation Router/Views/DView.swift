@@ -33,5 +33,5 @@ struct DView: View {
 }
 
 #Preview {
-    DView()
+    DView().environmentObject(Router())
 }

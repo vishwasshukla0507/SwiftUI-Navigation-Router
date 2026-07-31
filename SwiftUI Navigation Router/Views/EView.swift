@@ -17,5 +17,5 @@ struct EView: View {
 }
 
 #Preview {
-    EView()
+    EView().environmentObject(Router())
 }

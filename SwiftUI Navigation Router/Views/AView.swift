@@ -21,5 +21,5 @@ struct AView: View {
 }
 
 #Preview {
-    AView()
+    AView().environmentObject(Router())
 }

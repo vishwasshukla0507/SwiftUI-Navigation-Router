@@ -21,5 +21,5 @@ struct CView: View {
 }
 
 #Preview {
-    CView()
+    CView().environmentObject(Router())
 }
